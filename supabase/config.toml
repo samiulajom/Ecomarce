@@ -1,0 +1,25 @@
+project_id = "deshihaat"
+[api]
+enabled = true
+port = 54321
+[db]
+port = 54322
+major_version = 17
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173/auth/callback", "http://localhost:5173/reset-password"]
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+[local_smtp]
+enabled = true
+port = 54324
+[storage]
+enabled = true
+[functions.payments]
+verify_jwt = false
+
